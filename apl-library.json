@@ -1,0 +1,20 @@
+{
+  "name": "galaxy_release_util",
+  "package": "galaxy-release-util",
+  "version": "1.0.0",
+  "title": "مكتبة galaxy_release_util للغة APL",
+  "description": "مكتبة galaxy_release_util للغة APL. كلمات عربية للغة APL تلف حزمة galaxy_release_util.",
+  "entry": "galaxy_release_util_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "galaxy-release-util"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "galaxy_release_util"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-galaxy_release_util"
+}
