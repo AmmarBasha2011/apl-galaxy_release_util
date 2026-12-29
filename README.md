@@ -1,3 +1,5 @@
+Last updated: 2026-12-15
+
 # مكتبة galaxy_release_util للغة APL
 
 مكتبة galaxy_release_util للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `galaxy_release_util`.
